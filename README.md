@@ -37,9 +37,9 @@ amf cuda_llvm cuvid d3d11va d3d12va dxva2 ffnvcodec libvpl nvdec nvenc vulkan
 
 ## FFmpeg 版本信息
 
-Version: 9.2-dev.1433+261204 (n9.2-dev-1433-g4f139753)
+Version: 9.2-dev.1588+261208 (n9.2-dev-1588-g2b5f1742)
 
-Source: https://github.com/FFmpeg/FFmpeg/commit/4f13975374d3ec4a16afa6ee64e9107e4640f5c0
+Source: https://github.com/FFmpeg/FFmpeg/commit/2b5f17425f8ab0b5672526491bf1d5a6801d37f0
 
 License: GPL version 2 or later
 
@@ -47,39 +47,48 @@ License: GPL version 2 or later
 
 | libraries         | version                     |
 |-------------------|-----------------------------|
-| avisynth+         | 3.7.6-183-g640f4b74b        |
+| avisynth+         | 3.7.6-202-gf74d01fe6        |
 | lcms2             | 2.20-12-g5fc56f3e9          |
-| libaom            | 3.15.3-351-ga0c87e28f       |
-| libass            | 0.17.5-29-g841c52561        |
-| libdav1d          | 1.5.5-84-gc23f09ce2         |
+| libaom            | 3.15.3-379-gd05298bb3       |
+| libass            | 0.17.5-33-g49f9be0be        |
+| libdav1d          | 1.5.5-102-gc3c3000b2        |
 | libfontconfig     | 2.18.4                      |
-| libfreetype       | 2.15.0-50-gf5e0fe1e1        |
+| libfreetype       | 2.15.0-60-gcee8c45a7        |
 | libfribidi        | 1.0.18                      |
-| libharfbuzz       | 15.2.0-269-gacc06653f       |
-| libjxl            | 0.13.0-22-g62dfb99bb        |
+| libharfbuzz       | 15.2.0-292-g65d87e6ce       |
+| libjxl            | 0.13.0-23-g7a818e178        |
 | libmp3lame        | 4.0                         |
-| libopus           | 1.6.1-120-gde57d4903        |
-| libplacebo        | 7.387.0-209-g57ce179dc      |
+| libopus           | 1.6.1-129-gc9db67d65        |
+| libplacebo        | 7.387.0-245-g15641865d      |
 | librubberband     | 4.0.0-2-ge4296ac80          |
 | libsoxr           | 0.1.3                       |
-| libsvtav1         | 4.3.0                       |
+| libsvtav1         | 4.3.1-32-g6e501d7c7         |
 | libvorbis         | 1.3.7-37-g1b75110b5         |
-| libvpx            | 1.17.0-127-g7455465ef       |
-| libwebp           | 1.6.0-445-g3cadbd903        |
+| libvpx            | 1.17.0-128-gae5ba64a7       |
+| libwebp           | 1.6.0-450-gb58d3b99a        |
 | libx264           | 0.165.3223-g0480cb05        |
-| libx265           | 4.3-212-g90041ef0f          |
+| libx265           | 4.3-255-gf2ba2bcc0          |
 | libcurl           | 8.23.0                      |
 | libzimg           | 3.0.6-254-ge2e43d09a        |
 | sdl2              | 2.32.10-88-g2e5b9a860       |
 | vapoursynth       | R82                         |
-| whisper.cpp       | 1.9.6-184-g197887742        |
+| whisper.cpp       | 1.9.6-303-g45acbbae4        |
 | amf-headers       | 1.5.3                       |
 | ffnvcodec-headers | 13.1.15.0                   |
 | libvpl            | 2.17.0-3-gec718e8ed         |
-| vulkan-headers    | 1.4.363                     |
-| vulkan-loader     | 1.4.363                     |
+| vulkan-headers    | 1.4.370                     |
+| vulkan-loader     | 1.4.370                     |
 
 ## 更新记录
+
+2026-12-08
+* 使用 clang version 23.1.7 编译
+* libplacebo 更新至 v7.410.0
+* glslang 更新至 v16.7.0
+* shaderc 更新至 v2026.5
+* spirv-tools 更新至 v2026.5
+* svt-av1 更新至 v4.3.1
+* vulkan-headers vulkan-loader 更新至 v1.4.370
 
 2026-12-04
 * libplacebo 更新至 v7.404.0
