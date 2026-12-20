@@ -37,9 +37,9 @@ amf cuda_llvm cuvid d3d11va d3d12va dxva2 ffnvcodec libvpl nvdec nvenc vulkan
 
 ## FFmpeg 版本信息
 
-Version: 9.2-dev.2011+261216 (n9.2-dev-2011-g2a475454)
+Version: 9.2-dev.2303+261220 (n9.2-dev-2303-g34cdb7c1)
 
-Source: https://github.com/FFmpeg/FFmpeg/commit/2a475454f8a995d0ce2aee733c09ddc711376c5c
+Source: https://github.com/FFmpeg/FFmpeg/commit/34cdb7c1eef758019bbe027b3107d95427e02965
 
 License: GPL version 2 or later
 
@@ -47,27 +47,27 @@ License: GPL version 2 or later
 
 | libraries         | version                     |
 |-------------------|-----------------------------|
-| avisynth+         | 3.7.6-255-g1e1ccaedb        |
-| lcms2             | 2.20-14-g2450d7022          |
-| libaom            | 3.15.3-480-g6001c97c5       |
-| libass            | 0.17.5-35-ge8d515ae1        |
+| avisynth+         | 3.7.6-264-gc692d156e        |
+| lcms2             | 2.20-16-g982204311          |
+| libaom            | 3.15.3-530-g7fe94f565       |
+| libass            | 0.17.5-44-gcd8fce77b        |
 | libdav1d          | 1.5.5-114-g39626fd84        |
 | libfontconfig     | 2.18.4                      |
-| libfreetype       | 2.15.0-66-g28c9638df        |
+| libfreetype       | 2.15.0-71-g696b5265e        |
 | libfribidi        | 1.0.18                      |
-| libharfbuzz       | 15.2.0-301-g388729d37       |
-| libjxl            | 0.13.0-27-g600bd9527        |
+| libharfbuzz       | 15.2.0-314-g78f3e5c9e       |
+| libjxl            | 0.13.0-28-g191cf7e13        |
 | libmp3lame        | 4.1                         |
-| libopus           | 1.6.1-138-g4e56a2e24        |
-| libplacebo        | 7.387.0-347-g8bf27ed1d      |
+| libopus           | 1.6.1-139-g02ba31e11        |
+| libplacebo        | 7.387.0-364-g4cae5a1bd      |
 | librubberband     | 4.0.0-8-gda48b9ac0          |
 | libsoxr           | 0.1.3                       |
-| libsvtav1         | 4.3.1-56-g4ce917e3b         |
+| libsvtav1         | 4.3.1-58-g997cac9cc         |
 | libvorbis         | 1.3.7-37-g1b75110b5         |
-| libvpx            | 1.17.0-151-g7bac78de1       |
-| libwebp           | 1.6.0-471-ge90d9837b        |
+| libvpx            | 1.17.0-173-g4ecf33699       |
+| libwebp           | 1.6.0-491-g8d94efee9        |
 | libx264           | 0.165.3223-g0480cb05        |
-| libx265           | 4.4-1-ge28523f64            |
+| libx265           | 4.4-19-g03b580390           |
 | libcurl           | 8.24.0                      |
 | libzimg           | 3.0.6-256-g61d7ab240        |
 | sdl2              | 2.32.10-88-g2e5b9a860       |
@@ -80,6 +80,10 @@ License: GPL version 2 or later
 | vulkan-loader     | 1.4.370                     |
 
 ## 更新记录
+
+2026-12-20
+* 使用 clang version 23.1.8 编译
+* libplacebo 更新至 v7.420.0
 
 2026-12-16
 * libplacebo 更新至 v7.419.0
