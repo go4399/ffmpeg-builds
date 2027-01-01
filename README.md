@@ -37,9 +37,9 @@ amf cuda_llvm cuvid d3d11va d3d12va dxva2 ffnvcodec libvpl nvdec nvenc vulkan
 
 ## FFmpeg 版本信息
 
-Version: 9.2-dev.2951+261228 (n9.2-dev-2951-gaf0e760d)
+Version: 9.2-dev.3178+270101 (n9.2-dev-3178-gc6fb622a)
 
-Source: https://github.com/FFmpeg/FFmpeg/commit/af0e760de077e781286603f4da79b59923933ac2
+Source: https://github.com/FFmpeg/FFmpeg/commit/c6fb622a103b2fa29f2b8535a23d11b9c5da9ca0
 
 License: GPL version 2 or later
 
@@ -47,27 +47,27 @@ License: GPL version 2 or later
 
 | libraries         | version                     |
 |-------------------|-----------------------------|
-| avisynth+         | 3.7.6-285-ga7687ac1f        |
-| lcms2             | 2.20-17-g2083d97c8          |
-| libaom            | 3.15.3-565-g8054d70ba       |
+| avisynth+         | 3.7.6-286-gadcfaa29e        |
+| lcms2             | 2.20-22-gca6b3aeed          |
+| libaom            | 3.15.3-579-g1ac0eace3       |
 | libass            | 0.17.5-65-g09cf8a213        |
 | libdav1d          | 1.6.0-2-g5d6387559          |
 | libfontconfig     | 2.19.0                      |
-| libfreetype       | 2.15.0-111-gd0fdad7d5       |
+| libfreetype       | 2.15.0-113-g4f3f5cbab       |
 | libfribidi        | 1.0.18                      |
-| libharfbuzz       | 15.2.0-369-ga852315c7       |
+| libharfbuzz       | 15.2.0-394-gfbbdd5860       |
 | libjxl            | 0.13.0-28-g191cf7e13        |
 | libmp3lame        | 4.1                         |
 | libopus           | 1.6.1-139-g02ba31e11        |
-| libplacebo        | 7.387.0-374-gaaafef9d3      |
+| libplacebo        | 7.387.0-379-g8c3c0579a      |
 | librubberband     | 4.0.0-12-g4b373f450         |
 | libsoxr           | 0.1.3                       |
-| libsvtav1         | 4.3.1-58-g997cac9cc         |
+| libsvtav1         | 4.3.1-66-gdd363733e         |
 | libvorbis         | 1.3.7-37-g1b75110b5         |
-| libvpx            | 1.17.0-177-g58d53b38c       |
-| libwebp           | 1.6.0-505-g1fada34e6        |
+| libvpx            | 1.17.0-185-gc178e2fa2       |
+| libwebp           | 1.6.0-532-gc5f094919        |
 | libx264           | 0.165.3223-g0480cb05        |
-| libx265           | 4.4-23-g39debe9af           |
+| libx265           | 4.4-31-ge56be9d79           |
 | libcurl           | 8.24.0                      |
 | libzimg           | 3.0.6-256-g61d7ab240        |
 | sdl2              | 2.32.10-88-g2e5b9a860       |
